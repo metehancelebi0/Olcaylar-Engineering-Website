@@ -1,10 +1,431 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
+
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projelerimiz | Olcaylar Mühendislik</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
 </head>
 <body>
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">
+        <img src="assets/images/photo1.png" alt="Olcaylar Mühendislik">
+    </a>
+
+    <button class="menu-toggle" aria-label="Menüyü Aç">
+        ☰
+    </button>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="hizmetler.html">Hizmetler</a></li>
+        <li><a href="projeler.html" class="active-link">Projeler</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+
+        <li>
+            <a href="iletisim.html" class="nav-button">
+                Teklif Al
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<header class="projects-video-hero">
+
+    <video
+            class="projects-hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+    >
+        <source src="assets/videos/video2.mp4" type="video/mp4">
+    </video>
+
+    <div class="projects-video-overlay"></div>
+
+    <div class="projects-video-content">
+
+        <span>OLCAYLAR MÜHENDİSLİK</span>
+
+        <h1>Projelerimiz</h1>
+
+        <p>
+            Tasarımdan uygulamaya kadar her aşamada kaliteli işçilik,
+            doğru planlama ve mühendislik disipliniyle çalışıyoruz.
+        </p>
+
+        <a href="#project-gallery" class="btn-primary">
+            Projeleri İncele
+        </a>
+
+    </div>
+
+    <div class="scroll-indicator">
+        <span></span>
+        Aşağı Kaydır
+    </div>
+
+</header>
+
+<main>
+
+    <section class="projects-intro">
+
+        <div class="projects-intro-title">
+
+            <span class="section-title">ÇALIŞMALARIMIZ</span>
+
+            <h2>
+                Her Projeyi Detaylı Planlama ve Özenli İşçilikle Tamamlıyoruz
+            </h2>
+
+        </div>
+
+        <div class="projects-intro-text">
+
+            <p>
+                Olcaylar Mühendislik olarak iç mekan tasarımı, tadilat,
+                statik proje ve dış cephe uygulamalarında profesyonel
+                çözümler sunuyoruz.
+            </p>
+
+            <p>
+                Her projede estetik, güvenlik, dayanıklılık ve müşteri
+                memnuniyetini birlikte değerlendiriyoruz.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="project-showcase" id="project-gallery">
+
+        <article class="featured-project">
+
+            <div class="featured-project-image">
+
+                <img
+                        src="assets/images/photo2.jpg"
+                        alt="Modern iç mekan tasarımı"
+                >
+
+                <span class="project-category">
+                    İç Mekan Tasarımı
+                </span>
+
+            </div>
+
+            <div class="featured-project-content">
+
+                <span class="project-number">01</span>
+
+                <h2>Modern ve Fonksiyonel Yaşam Alanları</h2>
+
+                <p>
+                    Mekânın kullanım özelliklerini, ışık yapısını ve müşteri
+                    beklentilerini değerlendirerek estetik ve fonksiyonel
+                    iç mekan çözümleri geliştiriyoruz.
+                </p>
+
+                <ul>
+                    <li>Alan ve ihtiyaç analizi</li>
+                    <li>Fonksiyonel yerleşim planı</li>
+                    <li>Malzeme ve renk seçimi</li>
+                    <li>Profesyonel uygulama</li>
+                </ul>
+
+            </div>
+
+        </article>
+
+        <article class="featured-project featured-project-reverse">
+
+            <div class="featured-project-image">
+
+                <img
+                        src="assets/images/photo3.jpg"
+                        alt="Anahtar teslim tadilat projesi"
+                >
+
+                <span class="project-category">
+                    Anahtar Teslim Tadilat
+                </span>
+
+            </div>
+
+            <div class="featured-project-content">
+
+                <span class="project-number">02</span>
+
+                <h2>Planlamadan Teslimata Eksiksiz Uygulama</h2>
+
+                <p>
+                    Tadilat sürecinin tüm aşamalarını tek merkezden yönetiyor;
+                    uygulama, malzeme ve saha koordinasyonunu profesyonel
+                    şekilde gerçekleştiriyoruz.
+                </p>
+
+                <ul>
+                    <li>Ücretsiz keşif</li>
+                    <li>Uygulama planlaması</li>
+                    <li>İş ve ekip koordinasyonu</li>
+                    <li>Zamanında teslimat</li>
+                </ul>
+
+            </div>
+
+        </article>
+
+        <article class="featured-project">
+
+            <div class="featured-project-image">
+
+                <img
+                        src="assets/images/photo4.jpg"
+                        alt="Statik proje ve mühendislik çalışması"
+                >
+
+                <span class="project-category">
+                    Statik Proje
+                </span>
+
+            </div>
+
+            <div class="featured-project-content">
+
+                <span class="project-number">03</span>
+
+                <h2>Güvenli Yapılar İçin Profesyonel Mühendislik</h2>
+
+                <p>
+                    Güncel yönetmeliklere ve mühendislik standartlarına uygun
+                    statik projeler hazırlıyor; güvenli ve dayanıklı yapı
+                    çözümleri geliştiriyoruz.
+                </p>
+
+                <ul>
+                    <li>Teknik değerlendirme</li>
+                    <li>Statik hesaplamalar</li>
+                    <li>Uygulama projeleri</li>
+                    <li>Teknik danışmanlık</li>
+                </ul>
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <section class="project-gallery-section">
+
+        <div class="section-header">
+
+            <span class="section-title">PROJE GALERİSİ</span>
+
+            <h2>Uygulamalarımızdan Detaylar</h2>
+
+            <p>
+                Tasarım, uygulama ve mühendislik süreçlerimizden seçilmiş
+                çalışmalar.
+            </p>
+
+        </div>
+
+        <div class="project-gallery-grid">
+
+            <div class="gallery-item gallery-large">
+
+                <img
+                        src="assets/images/photo2.jpg"
+                        alt="İç mekan projesi"
+                >
+
+                <div class="gallery-overlay">
+                    <span>İç Mekan Tasarımı</span>
+                    <h3>Modern Yaşam Alanı</h3>
+                </div>
+
+            </div>
+
+            <div class="gallery-item">
+
+                <img
+                        src="assets/images/photo3.jpg"
+                        alt="Tadilat projesi"
+                >
+
+                <div class="gallery-overlay">
+                    <span>Tadilat</span>
+                    <h3>Anahtar Teslim Uygulama</h3>
+                </div>
+
+            </div>
+
+            <div class="gallery-item">
+
+                <img
+                        src="assets/images/photo4.jpg"
+                        alt="Mühendislik projesi"
+                >
+
+                <div class="gallery-overlay">
+                    <span>Mühendislik</span>
+                    <h3>Statik Proje Çalışması</h3>
+                </div>
+
+            </div>
+
+            <div class="gallery-item gallery-wide">
+
+                <img
+                        src="assets/images/photo2.jpg"
+                        alt="İç mekan uygulaması"
+                >
+
+                <div class="gallery-overlay">
+                    <span>Tasarım ve Uygulama</span>
+                    <h3>Fonksiyonel Mekân Çözümleri</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="project-video-section">
+
+        <div class="project-video-box">
+
+            <video
+                    controls
+                    muted
+                    playsinline
+                    preload="metadata"
+                    poster="assets/images/photo3.jpg"
+            >
+                <source src="assets/videos/video2.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+        <div class="project-video-text">
+
+            <span class="section-title">UYGULAMA SÜRECİ</span>
+
+            <h2>Projelerimizi Sahada Titizlikle Hayata Geçiriyoruz</h2>
+
+            <p>
+                Planlama aşamasından son kontrole kadar her detayı dikkatle
+                yönetiyor; kaliteli malzeme ve profesyonel işçilikle
+                projelerimizi tamamlıyoruz.
+            </p>
+
+            <a href="iletisim.html" class="btn-primary">
+                Projeniz İçin Bize Ulaşın
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="projects-cta">
+
+        <div>
+
+            <span>YENİ PROJENİZ İÇİN HAZIRIZ</span>
+
+            <h2>Hayalinizdeki Projeyi Birlikte Gerçekleştirelim</h2>
+
+            <p>
+                Ücretsiz keşif ve detaylı bilgi için bizimle iletişime
+                geçebilirsiniz.
+            </p>
+
+        </div>
+
+        <a href="iletisim.html" class="btn-primary">
+            Hemen Teklif Al
+        </a>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <img
+                    src="assets/images/photo1.png"
+                    alt="Olcaylar Mühendislik"
+            >
+
+            <p>
+                Hayallerinizi sağlam temeller üzerine inşa ediyoruz.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Hızlı Bağlantılar</h3>
+
+            <a href="index.html">Anasayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="hizmetler.html">Hizmetler</a>
+            <a href="projeler.html">Projeler</a>
+            <a href="iletisim.html">İletişim</a>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>İletişim</h3>
+
+            <a href="tel:+905318105164">
+                +90 531 810 51 64
+            </a>
+
+            <a
+                    href="https://www.instagram.com/olcaylar.muhendislik"
+                    target="_blank"
+                    rel="noopener noreferrer"
+            >
+                @olcaylar.muhendislik
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Olcaylar Mühendislik. Tüm hakları saklıdır.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="navbar.js"></script>
+<script src="main.js"></script>
 
 </body>
 </html>

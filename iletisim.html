@@ -1,10 +1,525 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
+
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>İletişim | Olcaylar Mühendislik</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
 </head>
 <body>
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">
+        <img
+                src="assets/images/photo1.png"
+                alt="Olcaylar Mühendislik"
+        >
+    </a>
+
+    <button class="menu-toggle" aria-label="Menüyü Aç">
+        ☰
+    </button>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="hizmetler.html">Hizmetler</a></li>
+        <li><a href="projeler.html">Projeler</a></li>
+        <li><a href="iletisim.html" class="active-link">İletişim</a></li>
+
+        <li>
+            <a href="#contact-form" class="nav-button">
+                Teklif Al
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<header class="page-hero contact-page-hero">
+
+    <div class="page-hero-overlay"></div>
+
+    <div class="page-hero-content">
+
+        <span>OLCAYLAR MÜHENDİSLİK</span>
+
+        <h1>İletişim</h1>
+
+        <p>
+            Projenizi konuşmak, ücretsiz keşif talebinde bulunmak veya
+            hizmetlerimiz hakkında bilgi almak için bize ulaşın.
+        </p>
+
+    </div>
+
+</header>
+
+<main>
+
+    <section class="contact-intro">
+
+        <div class="contact-intro-heading">
+
+            <span class="section-title">BİZE ULAŞIN</span>
+
+            <h2>
+                Projenizi Birlikte Planlayalım
+            </h2>
+
+        </div>
+
+        <div class="contact-intro-text">
+
+            <p>
+                İç mekan tasarımı, anahtar teslim tadilat, statik proje,
+                teknik danışmanlık ve dış cephe uygulamalarınız için
+                profesyonel destek sunuyoruz.
+            </p>
+
+            <p>
+                İhtiyacınızı bize iletin, projeniz için en uygun çözümü
+                birlikte oluşturalım.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="contact-info-section">
+
+        <a
+                href="tel:+905318105164"
+                class="contact-info-card"
+        >
+
+            <div class="contact-info-icon">
+                ☎
+            </div>
+
+            <span>TELEFON</span>
+
+            <h3>+90 531 810 51 64</h3>
+
+            <p>
+                Projeniz hakkında doğrudan görüşmek için bizi arayın.
+            </p>
+
+            <div class="contact-card-link">
+                Hemen Ara
+                <span>→</span>
+            </div>
+
+        </a>
+
+        <a
+                href="https://wa.me/905318105164?text=Merhaba%20Olcaylar%20M%C3%BChendislik%2C%20projem%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-info-card"
+        >
+
+            <div class="contact-info-icon">
+                ◉
+            </div>
+
+            <span>WHATSAPP</span>
+
+            <h3>Mesaj Gönderin</h3>
+
+            <p>
+                Hızlı bilgi almak ve keşif talebi oluşturmak için yazın.
+            </p>
+
+            <div class="contact-card-link">
+                WhatsApp'tan Yaz
+                <span>→</span>
+            </div>
+
+        </a>
+
+        <a
+                href="https://www.instagram.com/olcaylar.muhendislik"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-info-card"
+        >
+
+            <div class="contact-info-icon">
+                ◎
+            </div>
+
+            <span>INSTAGRAM</span>
+
+            <h3>@olcaylar.muhendislik</h3>
+
+            <p>
+                Güncel projelerimizi ve uygulamalarımızı inceleyin.
+            </p>
+
+            <div class="contact-card-link">
+                Profili Görüntüle
+                <span>→</span>
+            </div>
+
+        </a>
+
+    </section>
+
+    <section class="contact-main-section" id="contact-form">
+
+        <div class="contact-form-wrapper">
+
+            <div class="contact-form-heading">
+
+                <span class="section-title">TEKLİF FORMU</span>
+
+                <h2>Projenizden Bahsedin</h2>
+
+                <p>
+                    Formu doldurun, sizinle en kısa sürede iletişime
+                    geçelim.
+                </p>
+
+            </div>
+
+            <form
+                    class="contact-form"
+                    action="https://formspree.io/f/xpwzgknq"
+                    method="POST"
+            >
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Adınız Soyadınız
+                        </label>
+
+                        <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Adınızı ve soyadınızı yazın"
+                                required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Telefon Numaranız
+                        </label>
+
+                        <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="05XX XXX XX XX"
+                                required
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            E-posta Adresiniz
+                        </label>
+
+                        <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="ornek@email.com"
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="service">
+                            İlgilendiğiniz Hizmet
+                        </label>
+
+                        <select
+                                id="service"
+                                name="service"
+                                required
+                        >
+
+                            <option value="" disabled selected>
+                                Hizmet seçin
+                            </option>
+
+                            <option value="İç Mekan Tasarımı">
+                                İç Mekan Tasarımı
+                            </option>
+
+                            <option value="Anahtar Teslim Tadilat">
+                                Anahtar Teslim Tadilat
+                            </option>
+
+                            <option value="Statik Proje Çizimi">
+                                Statik Proje Çizimi
+                            </option>
+
+                            <option value="Teknik Danışmanlık">
+                                Teknik Danışmanlık
+                            </option>
+
+                            <option value="Dış Cephe Mantolama">
+                                Dış Cephe Mantolama
+                            </option>
+
+                            <option value="Diğer">
+                                Diğer
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Proje Detayları
+                    </label>
+
+                    <textarea
+                            id="message"
+                            name="message"
+                            rows="7"
+                            placeholder="Projeniz, yapılacak işlemler ve beklentileriniz hakkında bilgi verin..."
+                            required
+                    ></textarea>
+
+                </div>
+
+                <input
+                        type="hidden"
+                        name="_subject"
+                        value="Olcaylar Mühendislik Yeni Teklif Talebi"
+                >
+
+                <button type="submit" class="contact-submit-button">
+
+                    Teklif Talebi Gönder
+
+                    <span>→</span>
+
+                </button>
+
+                <p class="form-notice">
+                    Formu göndererek iletişim kurulmasını kabul etmiş
+                    olursunuz.
+                </p>
+
+            </form>
+
+        </div>
+
+        <aside class="contact-side-panel">
+
+            <div class="contact-side-overlay"></div>
+
+            <div class="contact-side-content">
+
+                <span>PROJENİZ İÇİN HAZIRIZ</span>
+
+                <h2>
+                    Hayallerinizi Sağlam Temeller Üzerine İnşa Edelim
+                </h2>
+
+                <p>
+                    İlk görüşmeden proje teslimine kadar planlı,
+                    şeffaf ve profesyonel bir süreç yürütüyoruz.
+                </p>
+
+                <div class="contact-side-list">
+
+                    <div>
+                        <strong>01</strong>
+                        <span>Ücretsiz keşif ve ihtiyaç analizi</span>
+                    </div>
+
+                    <div>
+                        <strong>02</strong>
+                        <span>Projelendirme ve detaylı planlama</span>
+                    </div>
+
+                    <div>
+                        <strong>03</strong>
+                        <span>Kaliteli malzeme ve profesyonel işçilik</span>
+                    </div>
+
+                    <div>
+                        <strong>04</strong>
+                        <span>Zamanında teslim ve süreç desteği</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </section>
+
+    <section class="contact-map-section">
+
+        <div class="contact-map-heading">
+
+            <span class="section-title">HİZMET BÖLGEMİZ</span>
+
+            <h2>
+                Projeleriniz İçin Yerinde Keşif Hizmeti
+            </h2>
+
+            <p>
+                Proje alanınızı yerinde inceliyor, ihtiyaçlarınıza özel
+                planlama ve teklif süreci oluşturuyoruz.
+            </p>
+
+        </div>
+
+        <div class="contact-location-box">
+
+            <div class="location-background"></div>
+
+            <div class="location-content">
+
+                <span>ÜCRETSİZ KEŞİF</span>
+
+                <h3>Proje Alanınızı Birlikte İnceleyelim</h3>
+
+                <p>
+                    Keşif randevusu oluşturmak için telefon veya WhatsApp
+                    üzerinden bize ulaşabilirsiniz.
+                </p>
+
+                <div class="location-buttons">
+
+                    <a
+                            href="tel:+905318105164"
+                            class="btn-primary"
+                    >
+                        Hemen Ara
+                    </a>
+
+                    <a
+                            href="https://wa.me/905318105164?text=Merhaba%20Olcaylar%20M%C3%BChendislik%2C%20%C3%BCcretsiz%20ke%C5%9Fif%20talebinde%20bulunmak%20istiyorum."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn-outline-light"
+                    >
+                        WhatsApp'tan Yaz
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<a
+        href="https://wa.me/905318105164?text=Merhaba%20Olcaylar%20M%C3%BChendislik%2C%20projem%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="floating-whatsapp"
+        aria-label="WhatsApp üzerinden iletişime geç"
+>
+
+    <span>◉</span>
+
+    <div>
+        <small>Hızlı İletişim</small>
+        <strong>WhatsApp</strong>
+    </div>
+
+</a>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <img
+                    src="assets/images/photo1.png"
+                    alt="Olcaylar Mühendislik"
+            >
+
+            <p>
+                Hayallerinizi sağlam temeller üzerine inşa ediyoruz.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Hızlı Bağlantılar</h3>
+
+            <a href="index.html">Anasayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="hizmetler.html">Hizmetler</a>
+            <a href="projeler.html">Projeler</a>
+            <a href="iletisim.html">İletişim</a>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>İletişim</h3>
+
+            <a href="tel:+905318105164">
+                +90 531 810 51 64
+            </a>
+
+            <a
+                    href="https://www.instagram.com/olcaylar.muhendislik"
+                    target="_blank"
+                    rel="noopener noreferrer"
+            >
+                @olcaylar.muhendislik
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Olcaylar Mühendislik. Tüm hakları saklıdır.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="navbar.js"></script>
+<script src="main.js"></script>
 
 </body>
 </html>
