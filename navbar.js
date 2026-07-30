@@ -4,67 +4,50 @@ document.addEventListener("DOMContentLoaded", () => {
     const navLinks = document.querySelector(".nav-links");
     const navbar = document.querySelector(".navbar");
 
-    if (!menuToggle || !navLinks) {
+    if (!menuToggle || !navLinks || !navbar) {
         return;
     }
 
-    menuToggle.addEventListener("click", () => {
+    const closeMenu = () => {
+        navLinks.classList.remove("nav-open");
+        menuToggle.classList.remove("menu-open");
+        document.body.classList.remove("menu-active");
+        menuToggle.setAttribute("aria-expanded", "false");
+    };
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Menüyü aç veya kapat");
+
+    menuToggle.addEventListener("click", event => {
+        event.stopPropagation();
 
         const isOpen = navLinks.classList.toggle("nav-open");
 
         menuToggle.classList.toggle("menu-open", isOpen);
-
-        menuToggle.setAttribute(
-            "aria-expanded",
-            isOpen ? "true" : "false"
-        );
-
         document.body.classList.toggle("menu-active", isOpen);
-
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
 
     navLinks.querySelectorAll("a").forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            navLinks.classList.remove("nav-open");
-            menuToggle.classList.remove("menu-open");
-            document.body.classList.remove("menu-active");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
-        });
-
+        link.addEventListener("click", closeMenu);
     });
 
     document.addEventListener("click", event => {
-
-        const clickedInsideNavbar = navbar.contains(event.target);
-
-        if (!clickedInsideNavbar) {
-
-            navLinks.classList.remove("nav-open");
-            menuToggle.classList.remove("menu-open");
-            document.body.classList.remove("menu-active");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
+        if (!navbar.contains(event.target)) {
+            closeMenu();
         }
+    });
 
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            closeMenu();
+        }
     });
 
     window.addEventListener("resize", () => {
-
         if (window.innerWidth > 900) {
-
-            navLinks.classList.remove("nav-open");
-            menuToggle.classList.remove("menu-open");
-            document.body.classList.remove("menu-active");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
+            closeMenu();
         }
-
     });
 
 });
