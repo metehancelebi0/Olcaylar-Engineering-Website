@@ -8,22 +8,25 @@
 
     <title>Olcaylar Mühendislik</title>
 
-    <link rel="icon" type="image/png" href="assets/images/favicon.png?v=3">
-    <link rel="apple-touch-icon" href="assets/images/favicon.png?v=3">
+    <link rel="icon" type="image/png" href="assets/images/favicon.jpg?v=3">
+    <link rel="apple-touch-icon" href="assets/images/favicon.jpg?v=3">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
     <link rel="stylesheet" href="responsive.css">
 
 </head>
 
 <body>
 
+
+
 <!-- ================= NAVBAR ================= -->
 
 <nav class="navbar">
 
     <a href="index.html" class="logo">
-        <img src="assets/images/photo1.png" alt="Olcaylar Mühendislik">
+        <img src="assets/images/photo1.jpg" alt="Olcaylar Mühendislik">
     </a>
 
     <button class="menu-toggle" aria-label="Menüyü Aç">
@@ -51,6 +54,17 @@
 <!-- ================= HERO ================= -->
 
 <section class="hero">
+
+    <div class="hero-particles" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
 
     <video autoplay muted loop playsinline class="hero-video">
 
@@ -86,16 +100,12 @@
 
         <div class="hero-buttons">
 
-            <a href="#" class="btn-primary">
-
+            <a href="projeler.html" class="btn-primary">
                 Projelerimiz
-
             </a>
 
-            <a href="#" class="btn-secondary">
-
+            <a href="iletisim.html" class="btn-secondary">
                 İletişime Geç
-
             </a>
 
         </div>
@@ -131,10 +141,27 @@
 
             </p>
 
-            <a href="#" class="btn-primary">
+            <div class="about-stats">
 
+                <div class="stat-box">
+                    <h3>20+</h3>
+                    <span>Tamamlanan Proje</span>
+                </div>
+
+                <div class="stat-box">
+                    <h3>%100</h3>
+                    <span>Müşteri Memnuniyeti</span>
+                </div>
+
+                <div class="stat-box">
+                    <h3>5+</h3>
+                    <span>Hizmet Alanı</span>
+                </div>
+
+            </div>
+
+            <a href="hakkimizda.html" class="btn-primary">
                 Daha Fazla
-
             </a>
 
         </div>
@@ -213,19 +240,54 @@
 
     <div class="services-list">
 
-        <h2>Neler Yapıyoruz?</h2>
+        <h2 class="fade-up">Neler Yapıyoruz?</h2>
 
-        <div class="service-items">
+        <div class="services-grid">
 
-            <div class="service-item">✔ İç Mekan Tasarımı</div>
+            <div class="service-item">
+                <span class="service-number">01</span>
+                <h3>İç Mekan Tasarımı</h3>
+                <p>
+                    Yaşam alanlarını estetik, işlevsel ve kullanıcı ihtiyaçlarına uygun
+                    şekilde tasarlıyoruz.
+                </p>
+            </div>
 
-            <div class="service-item">✔ Anahtar Teslim Tadilat</div>
+            <div class="service-item">
+                <span class="service-number">02</span>
+                <h3>Anahtar Teslim Tadilat</h3>
+                <p>
+                    Tadilat sürecini planlamadan uygulamaya kadar eksiksiz biçimde
+                    yönetiyoruz.
+                </p>
+            </div>
 
-            <div class="service-item">✔ Statik Proje Çizimi</div>
+            <div class="service-item">
+                <span class="service-number">03</span>
+                <h3>Statik Proje Çizimi</h3>
+                <p>
+                    Güvenli, yönetmeliklere uygun ve uygulanabilir statik projeler
+                    hazırlıyoruz.
+                </p>
+            </div>
 
-            <div class="service-item">✔ Teknik Danışmanlık</div>
+            <div class="service-item">
+                <span class="service-number">04</span>
+                <h3>Teknik Danışmanlık</h3>
+                <p>
+                    Projelerin her aşamasında doğru kararlar alınması için profesyonel
+                    teknik destek sunuyoruz.
+                </p>
+            </div>
 
-            <div class="service-item">✔ Dış Cephe Mantolama</div>
+            <div class="service-item">
+                <span class="service-number">05</span>
+                <h3>Dış Cephe Mantolama</h3>
+                <p>
+                    Isı yalıtımı, enerji verimliliği ve yapı estetiğini bir arada
+                    sağlayan uygulamalar gerçekleştiriyoruz.
+                </p>
+            </div>
 
         </div>
 
@@ -295,17 +357,98 @@
 
 </section>
 
-<!-- ================= FOOTER ================= -->
+<section class="home-cta">
+
+    <div class="container home-cta-content">
+
+        <div class="home-cta-text">
+
+            <span class="section-label">
+                PROJENİZİ BİRLİKTE HAYATA GEÇİRELİM
+            </span>
+
+            <h2>
+                Güvenilir mühendislik çözümleri için bizimle iletişime geçin.
+            </h2>
+
+            <p>
+                Projenizi dinleyelim, ihtiyaçlarınızı analiz edelim ve size en
+                uygun çözümü birlikte planlayalım.
+            </p>
+
+        </div>
+
+        <div class="home-cta-buttons">
+
+            <a href="tel:+905318105164" class="cta-phone">
+                Hemen Ara
+            </a>
+
+            <a href="iletisim.html" class="cta-contact">
+                İletişim Formu
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 
 <footer class="footer">
 
-    <img src="assets/images/photo1.png" alt="Logo">
+    <div class="container footer-grid">
 
-    <p>© 2026 Olcaylar Mühendislik. Tüm Hakları Saklıdır.</p>
+        <div class="footer-col footer-brand">
+
+            <img src="assets/images/photo1.jpg"
+                 alt="Olcaylar Mühendislik"
+                 class="footer-logo">
+
+            <p>
+                Hayallerinizi sağlam temeller üzerine inşa ediyoruz.
+                Kaliteli işçilik, güvenilir mühendislik ve zamanında teslim
+                anlayışıyla projelerinizi hayata geçiriyoruz.
+            </p>
+
+        </div>
+
+        <div class="footer-col">
+
+            <h3>Sayfalar</h3>
+
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="projeler.html">Projeler</a></li>
+                <li><a href="referanslar.html">Referanslar</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+
+        </div>
+
+        <div class="footer-col">
+
+            <h3>İletişim</h3>
+
+            <ul>
+                <li>📞 +90 531 810 51 64</li>
+                <li>📍 Muğla / Türkiye</li>
+                <li>📷 @olcaylar.muhendislik</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Olcaylar Mühendislik. Tüm hakları saklıdır.
+    </div>
 
 </footer>
 
 <script src="navbar.js"></script>
+<script src="main.js"></script>
 
 </body>
 </html>
