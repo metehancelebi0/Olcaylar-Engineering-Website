@@ -4507,4 +4507,24 @@ body.page-leaving{
     filter:blur(6px);
     transform:scale(.997);
 }
+/* YATAY TAŞMA DÜZELTME */
 
+html,
+body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden;
+}
+
+*,
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+img,
+video,
+svg{
+    max-width:100%;
+    height:auto;
+}
