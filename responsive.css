@@ -1520,3 +1520,373 @@ body.page-leaving{
         max-width:100%;
     }
 }
+/* ==========================================
+   FINAL MOBILE / TABLET STABILITY FIX
+   Android + iOS + Tablet
+========================================== */
+
+@media screen and (max-width: 1024px){
+
+    /* --------------------------
+       GLOBAL OVERFLOW FIX
+    -------------------------- */
+
+    html,
+    body{
+        width:100%;
+        max-width:100%;
+        overflow-x:hidden !important;
+        overscroll-behavior-x:none;
+    }
+
+    body{
+        position:relative;
+    }
+
+    *,
+    *::before,
+    *::after{
+        box-sizing:border-box;
+    }
+
+    img,
+    video,
+    svg,
+    iframe{
+        max-width:100%;
+    }
+
+
+    /* --------------------------
+       NAVBAR
+    -------------------------- */
+
+    .navbar{
+        width:100% !important;
+        max-width:100% !important;
+
+        min-height:82px;
+        height:82px;
+
+        padding:0 18px !important;
+
+        overflow:visible !important;
+
+        -webkit-backdrop-filter:none !important;
+        backdrop-filter:none !important;
+    }
+
+    .navbar.navbar-scrolled{
+        background:#080c14 !important;
+
+        -webkit-backdrop-filter:none !important;
+        backdrop-filter:none !important;
+    }
+
+
+    /* --------------------------
+       LOGO
+    -------------------------- */
+
+    .navbar .logo{
+        width:190px !important;
+        max-width:190px !important;
+        height:82px !important;
+
+        flex-shrink:0;
+
+        overflow:visible !important;
+    }
+
+    .navbar .logo img{
+        width:190px !important;
+        max-width:190px !important;
+        height:auto !important;
+
+        transform:none !important;
+
+        object-fit:contain;
+    }
+
+
+    /* --------------------------
+       MOBILE MENU
+    -------------------------- */
+
+    .menu-toggle{
+        display:flex;
+
+        width:46px;
+        height:46px;
+
+        align-items:center;
+        justify-content:center;
+
+        flex-shrink:0;
+
+        padding:0;
+
+        font-size:30px;
+
+        background:transparent !important;
+
+        border:0;
+
+        -webkit-tap-highlight-color:transparent;
+    }
+
+    .nav-links{
+        position:fixed !important;
+
+        top:0 !important;
+        right:-100% !important;
+        left:auto !important;
+
+        width:min(360px, 88vw) !important;
+        max-width:88vw !important;
+
+        height:100vh;
+        height:100dvh;
+
+        padding:
+            calc(100px + env(safe-area-inset-top))
+            28px
+            calc(35px + env(safe-area-inset-bottom));
+
+        background:#080c14 !important;
+
+        -webkit-backdrop-filter:none !important;
+        backdrop-filter:none !important;
+
+        overflow-y:auto;
+        overflow-x:hidden;
+
+        transition:right .35s ease;
+
+        z-index:10003 !important;
+    }
+
+    .nav-links.nav-open,
+    .nav-links.active{
+        right:0 !important;
+    }
+
+
+    /* MOBİLDE EKRANI BLUR YAPMA */
+    body.menu-active::after{
+        background:rgba(0,0,0,.52) !important;
+
+        -webkit-backdrop-filter:none !important;
+        backdrop-filter:none !important;
+    }
+
+
+    /* --------------------------
+       HERO
+    -------------------------- */
+
+    .hero{
+        width:100%;
+
+        min-height:100vh;
+        min-height:100svh;
+
+        padding:
+            calc(100px + env(safe-area-inset-top))
+            20px
+            55px;
+
+        overflow:hidden !important;
+    }
+
+    .hero-video,
+    .hero video{
+        position:absolute;
+
+        width:100%;
+        height:100%;
+
+        max-width:none;
+
+        object-fit:cover;
+        object-position:center;
+
+        pointer-events:none;
+    }
+
+    .hero-content{
+        width:100% !important;
+        max-width:760px !important;
+
+        margin-inline:auto !important;
+
+        transform:none !important;
+    }
+
+    .hero-content h1{
+        font-size:clamp(32px, 8vw, 48px);
+        line-height:1.12;
+    }
+
+    .hero-content p{
+        font-size:16px;
+        line-height:1.65;
+    }
+
+
+    /* --------------------------
+       SECTIONS
+    -------------------------- */
+
+    section,
+    main,
+    header,
+    footer{
+        max-width:100%;
+    }
+
+    .container{
+        width:100% !important;
+        max-width:100% !important;
+
+        margin-inline:auto;
+
+        padding-left:22px;
+        padding-right:22px;
+    }
+
+
+    /* --------------------------
+       GRID SAFETY
+    -------------------------- */
+
+    .project-grid,
+    .services-grid,
+    .why-us-grid,
+    .mission-vision,
+    .process-grid,
+    .references-stats,
+    .reference-project-grid,
+    .comments-grid,
+    .contact-info-section{
+        max-width:100%;
+    }
+
+    .project-card,
+    .service-item,
+    .why-us-item,
+    .mission-card,
+    .process-card,
+    .reference-project-card,
+    .comment-card,
+    .contact-info-card{
+        min-width:0;
+        max-width:100%;
+    }
+
+
+    /* --------------------------
+       ANIMATION OVERFLOW FIX
+    -------------------------- */
+
+    .cinematic-reveal,
+    .cinematic-reveal.reveal-left,
+    .cinematic-reveal.reveal-right,
+    .polish-reveal,
+    .polish-reveal.polish-left,
+    .polish-reveal.polish-right{
+        max-width:100%;
+
+        transform:translateY(24px) !important;
+    }
+
+    .cinematic-reveal.is-visible,
+    .polish-reveal.is-visible{
+        transform:none !important;
+    }
+
+
+    /* --------------------------
+       FOOTER
+    -------------------------- */
+
+    .footer{
+        width:100%;
+        overflow:hidden;
+    }
+
+    .footer-grid{
+        width:100%;
+        max-width:100%;
+    }
+
+    .footer .footer-logo{
+        max-width:100% !important;
+        height:auto !important;
+    }
+}
+@media screen and (max-width: 600px){
+
+    .navbar{
+        height:76px;
+        min-height:76px;
+
+        padding:0 14px !important;
+    }
+
+    .navbar .logo{
+        width:160px !important;
+        max-width:160px !important;
+        height:76px !important;
+    }
+
+    .navbar .logo img{
+        width:160px !important;
+        max-width:160px !important;
+    }
+
+    .hero{
+        padding-left:16px;
+        padding-right:16px;
+    }
+
+    .hero-content h1{
+        font-size:clamp(29px, 9vw, 38px);
+    }
+
+    .hero-content p{
+        font-size:15px;
+    }
+
+    .hero-buttons{
+        width:100%;
+    }
+
+    .hero-buttons a{
+        width:min(290px, 100%);
+    }
+
+    .container{
+        padding-left:16px;
+        padding-right:16px;
+    }
+}
+@media screen and (min-width: 601px) and (max-width: 1024px){
+
+    .navbar .logo{
+        width:210px !important;
+        max-width:210px !important;
+    }
+
+    .navbar .logo img{
+        width:210px !important;
+        max-width:210px !important;
+    }
+
+    .project-grid,
+    .services-grid,
+    .references-stats,
+    .reference-project-grid{
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+    }
+}
