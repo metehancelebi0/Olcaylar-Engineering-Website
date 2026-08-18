@@ -1,3 +1,4 @@
+```
 /* ===========================
    TABLET
 =========================== */
@@ -171,7 +172,7 @@
 }
 
 /* ===========================
-   KÜÇÜK TELEFONLAR
+   KÃœÃ‡ÃœK TELEFONLAR
 =========================== */
 
 @media (max-width:480px){
@@ -1008,7 +1009,7 @@
     }
 
     .nav-links::before{
-        content:"MENÜ";
+        content:"MENÃœ";
 
         position:absolute;
         top:44px;
@@ -1176,39 +1177,22 @@ body{
 
 
 /* =========================================================
-   FINAL MOBILE NAVIGATION + SHARPNESS OVERRIDE
-   Keeps desktop design intact. Applies only <= 900px.
+   CLEAN MOBILE/TABLET LAYOUT OVERRIDE
+   Desktop (>900px) remains unchanged.
 ========================================================= */
+
 @media screen and (max-width:900px){
-    html,
-    body{
+    html, body{
         width:100%;
         max-width:100%;
         overflow-x:hidden !important;
-        overscroll-behavior-x:none;
     }
 
-    body.menu-active{
-        overflow:hidden !important;
-        touch-action:auto !important;
-        filter:none !important;
-        -webkit-filter:none !important;
+    body{
+        padding-left:0 !important;
+        padding-right:0 !important;
     }
 
-    /* Remove every legacy dim/blur layer used by the mobile menu. */
-    body.menu-active::before,
-    body.menu-active::after{
-        content:none !important;
-        display:none !important;
-        pointer-events:none !important;
-        opacity:0 !important;
-        filter:none !important;
-        -webkit-filter:none !important;
-        backdrop-filter:none !important;
-        -webkit-backdrop-filter:none !important;
-    }
-
-    /* Solid mobile navbar: no GPU backdrop blur on Android/iOS. */
     .navbar,
     .navbar.navbar-scrolled{
         position:fixed !important;
@@ -1219,19 +1203,14 @@ body{
         height:82px !important;
         min-height:82px !important;
         padding:0 18px !important;
-        display:flex !important;
         flex-direction:row !important;
         align-items:center !important;
         justify-content:space-between !important;
         background:#080c14 !important;
-        border-bottom:1px solid rgba(255,255,255,.08) !important;
-        box-shadow:0 8px 28px rgba(0,0,0,.18) !important;
-        transform:none !important;
-        filter:none !important;
-        -webkit-filter:none !important;
         backdrop-filter:none !important;
         -webkit-backdrop-filter:none !important;
-        overflow:visible !important;
+        filter:none !important;
+        -webkit-filter:none !important;
         z-index:20000 !important;
     }
 
@@ -1241,9 +1220,6 @@ body{
         height:82px !important;
         display:flex !important;
         align-items:center !important;
-        flex-shrink:0 !important;
-        overflow:visible !important;
-        z-index:20002 !important;
     }
 
     .navbar .logo img{
@@ -1251,44 +1227,36 @@ body{
         max-width:190px !important;
         height:auto !important;
         transform:none !important;
+        object-fit:contain !important;
         filter:none !important;
         -webkit-filter:none !important;
-        object-fit:contain !important;
     }
 
     .menu-toggle{
-        position:relative !important;
-        z-index:20004 !important;
+        display:flex !important;
         width:46px !important;
         height:46px !important;
-        display:flex !important;
         align-items:center !important;
         justify-content:center !important;
-        flex-shrink:0 !important;
         padding:0 !important;
         color:#fff !important;
         background:transparent !important;
-        border:1px solid rgba(255,255,255,.16) !important;
-        border-radius:9px !important;
+        border:1px solid rgba(255,255,255,.18) !important;
+        border-radius:10px !important;
         font-size:30px !important;
         line-height:1 !important;
-        cursor:pointer !important;
+        z-index:20004 !important;
         pointer-events:auto !important;
         touch-action:manipulation !important;
-        -webkit-tap-highlight-color:transparent !important;
-        filter:none !important;
-        -webkit-filter:none !important;
     }
 
-    /* Slide-in panel. Closed panel cannot intercept taps. */
     .nav-links{
         position:fixed !important;
         top:0 !important;
         right:0 !important;
         left:auto !important;
-        width:min(360px, 88vw) !important;
+        width:min(360px,88vw) !important;
         max-width:88vw !important;
-        height:100vh !important;
         height:100dvh !important;
         margin:0 !important;
         padding:calc(102px + env(safe-area-inset-top)) 28px calc(32px + env(safe-area-inset-bottom)) !important;
@@ -1298,20 +1266,17 @@ body{
         justify-content:flex-start !important;
         gap:0 !important;
         background:#080c14 !important;
-        box-shadow:-18px 0 45px rgba(0,0,0,.32) !important;
-        overflow-y:auto !important;
-        overflow-x:hidden !important;
         transform:translate3d(105%,0,0) !important;
         transition:transform .32s cubic-bezier(.2,.75,.25,1) !important;
         visibility:hidden !important;
-        opacity:1 !important;
         pointer-events:none !important;
-        filter:none !important;
-        -webkit-filter:none !important;
+        overflow-y:auto !important;
+        overflow-x:hidden !important;
         backdrop-filter:none !important;
         -webkit-backdrop-filter:none !important;
+        filter:none !important;
+        -webkit-filter:none !important;
         z-index:20003 !important;
-        -webkit-overflow-scrolling:touch;
     }
 
     .nav-links.nav-open,
@@ -1322,7 +1287,7 @@ body{
     }
 
     .nav-links::before{
-        content:"MENÜ" !important;
+        content:"MENÃœ" !important;
         position:static !important;
         display:block !important;
         margin:0 0 22px !important;
@@ -1330,16 +1295,12 @@ body{
         font-size:11px !important;
         font-weight:800 !important;
         letter-spacing:3px !important;
-        pointer-events:none !important;
     }
 
     .nav-links li{
-        position:relative !important;
         width:100% !important;
         margin:0 !important;
         border-bottom:1px solid rgba(255,255,255,.09) !important;
-        z-index:1 !important;
-        pointer-events:auto !important;
     }
 
     .nav-links li:last-child{
@@ -1348,8 +1309,6 @@ body{
     }
 
     .nav-links a{
-        position:relative !important;
-        z-index:2 !important;
         width:100% !important;
         min-height:58px !important;
         display:flex !important;
@@ -1359,21 +1318,8 @@ body{
         color:#fff !important;
         font-size:17px !important;
         font-weight:600 !important;
-        text-decoration:none !important;
         pointer-events:auto !important;
         touch-action:manipulation !important;
-        -webkit-tap-highlight-color:rgba(226,185,47,.12) !important;
-        filter:none !important;
-        -webkit-filter:none !important;
-    }
-
-    .nav-links > li > a:not(.nav-button)::before,
-    .nav-links > li > a:not(.nav-button)::after{
-        display:none !important;
-    }
-
-    .nav-links > li > a.active-link{
-        color:#e2b92f !important;
     }
 
     .nav-links .nav-button{
@@ -1387,35 +1333,142 @@ body{
         font-weight:800 !important;
     }
 
-    /* No mobile blur on actual page content. */
-    body,
-    main,
-    section,
-    header,
-    footer,
-    .hero,
-    .page-hero,
-    .projects-video-hero,
-    .projects-intro,
-    .project-showcase,
-    .featured-project,
-    .featured-project-image,
-    .featured-project-content,
-    .project-gallery-section{
-        filter:none !important;
-        -webkit-filter:none !important;
-        backdrop-filter:none !important;
-        -webkit-backdrop-filter:none !important;
+    body.menu-active::before,
+    body.menu-active::after{
+        content:none !important;
+        display:none !important;
     }
 
     .hero,
     .page-hero,
     .projects-video-hero{
+        min-height:100svh !important;
+        min-height:100dvh !important;
         padding-top:max(110px, calc(82px + env(safe-area-inset-top))) !important;
+    }
+
+    .page-hero{
+        padding-left:22px !important;
+        padding-right:22px !important;
+        padding-bottom:56px !important;
+    }
+
+    .page-hero-content,
+    .projects-video-content,
+    .hero-content{
+        width:min(100%, 760px) !important;
+        margin-inline:auto !important;
+        transform:none !important;
+    }
+
+    .page-hero-content h1,
+    .projects-video-content h1{
+        font-size:clamp(44px, 10vw, 64px) !important;
+        line-height:1.02 !important;
+        letter-spacing:-1.5px !important;
+    }
+
+    .page-hero-content p,
+    .projects-video-content p{
+        max-width:640px !important;
+        font-size:16px !important;
+        line-height:1.65 !important;
+    }
+
+    .projects-intro,
+    .contact-intro,
+    .references-intro{
+        width:calc(100% - 44px) !important;
+        grid-template-columns:1fr !important;
+        gap:28px !important;
+    }
+
+    .featured-project,
+    .service-detail-card,
+    .project-video-section,
+    .contact-main-section{
+        grid-template-columns:1fr !important;
+    }
+
+    .featured-project-reverse .featured-project-image,
+    .featured-project-reverse .featured-project-content,
+    .service-detail-reverse .service-detail-image,
+    .service-detail-reverse .service-detail-visual,
+    .service-detail-reverse .service-detail-content{
+        order:initial !important;
+    }
+
+    .mission-vision,
+    .why-us-grid,
+    .process-grid,
+    .reference-project-grid,
+    .comments-grid,
+    .contact-info-section,
+    .functional-projects-grid{
+        grid-template-columns:1fr !important;
+    }
+
+    .footer{
+        width:100% !important;
+        padding:56px 0 0 !important;
+        overflow:hidden !important;
+    }
+
+    .footer .container{
+        width:calc(100% - 40px) !important;
+        max-width:none !important;
+        margin:0 auto !important;
+        padding:0 !important;
+    }
+
+    .footer-grid{
+        width:100% !important;
+        display:grid !important;
+        grid-template-columns:1fr !important;
+        gap:34px !important;
+    }
+
+    .footer-col,
+    .footer-brand{
+        width:100% !important;
+        min-width:0 !important;
+        grid-column:auto !important;
+    }
+
+    .footer .footer-logo{
+        width:min(300px, 78vw) !important;
+        max-width:100% !important;
+        margin:0 0 20px !important;
+    }
+
+    .footer-brand p{
+        max-width:560px !important;
+        font-size:15px !important;
+        line-height:1.8 !important;
+    }
+
+    .footer h3{
+        margin:0 0 16px !important;
+        font-size:19px !important;
+    }
+
+    .footer li{
+        margin-bottom:12px !important;
+        font-size:15px !important;
+        line-height:1.65 !important;
+    }
+
+    .footer-bottom{
+        width:calc(100% - 40px) !important;
+        margin:38px auto 0 !important;
+        padding:22px 0 calc(22px + env(safe-area-inset-bottom)) !important;
+        text-align:center !important;
+        font-size:14px !important;
+        line-height:1.6 !important;
     }
 }
 
-@media screen and (max-width:480px){
+@media screen and (max-width:600px){
     .navbar,
     .navbar.navbar-scrolled{
         height:76px !important;
@@ -1434,16 +1487,88 @@ body{
         max-width:160px !important;
     }
 
-    .menu-toggle{
-        width:44px !important;
-        height:44px !important;
-        font-size:28px !important;
+    .hero,
+    .page-hero,
+    .projects-video-hero{
+        padding-top:max(104px, calc(76px + env(safe-area-inset-top))) !important;
     }
 
-    .nav-links{
-        width:90vw !important;
-        max-width:90vw !important;
-        padding-left:25px !important;
-        padding-right:25px !important;
+    .hero-content{
+        width:100% !important;
+        padding-inline:16px !important;
+    }
+
+    .hero-content h1{
+        font-size:clamp(36px, 11vw, 48px) !important;
+        line-height:1.04 !important;
+        letter-spacing:-1.5px !important;
+        margin-bottom:22px !important;
+    }
+
+    .hero-content p{
+        font-size:16px !important;
+        line-height:1.65 !important;
+        margin-bottom:28px !important;
+    }
+
+    .page-hero-content h1,
+    .projects-video-content h1{
+        font-size:clamp(42px, 12vw, 56px) !important;
+    }
+
+    .about-detail,
+    .services-detail,
+    .project-showcase,
+    .project-video-section,
+    .contact-intro,
+    .references-intro{
+        width:calc(100% - 32px) !important;
+    }
+
+    .about-detail,
+    .mission-vision,
+    .why-us,
+    .work-process,
+    .project-gallery-section,
+    .contact-form-wrapper,
+    .contact-map-section,
+    .reference-projects,
+    .customer-comments{
+        padding-left:16px !important;
+        padding-right:16px !important;
+    }
+
+    .about-detail-content h2,
+    .service-detail-content h2,
+    .projects-intro-title h2,
+    .featured-project-content h2,
+    .project-video-text h2,
+    .contact-intro-heading h2,
+    .contact-form-heading h2,
+    .contact-map-heading h2,
+    .references-intro-heading h2{
+        font-size:clamp(30px, 8.5vw, 38px) !important;
+        line-height:1.15 !important;
+    }
+
+    .featured-project-image img,
+    .service-detail-image img,
+    .project-video-box video{
+        height:auto !important;
+        aspect-ratio:4 / 3 !important;
+        object-fit:cover !important;
+    }
+
+    .footer .container{
+        width:calc(100% - 32px) !important;
+    }
+
+    .footer .footer-logo{
+        width:min(260px, 82vw) !important;
+    }
+
+    .footer-bottom{
+        width:calc(100% - 32px) !important;
+        font-size:13px !important;
     }
 }
