@@ -4995,3 +4995,7 @@ svg{
     }
 
 }
+/* KEŞFET scroll göstergesini kaldır */
+.scroll-indicator{
+    display:none !important;
+}
