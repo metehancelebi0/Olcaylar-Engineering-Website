@@ -468,3 +468,55 @@ if(themeToggle){
         }
     });
 }
+/* ==================================================
+   PROJECT GALLERY ANIMATION
+================================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const galleryElements =
+        document.querySelectorAll(
+            ".editorial-card, " +
+            ".functional-project-card, " +
+            ".functional-projects-heading"
+        );
+
+    if (!galleryElements.length) {
+        return;
+    }
+
+    const galleryObserver =
+        new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (!entry.isIntersecting) {
+                    return;
+                }
+
+                entry.target.classList.add(
+                    "gallery-visible"
+                );
+
+                galleryObserver.unobserve(
+                    entry.target
+                );
+
+            });
+
+        },{
+            threshold:0.12,
+            rootMargin:"0px 0px -8% 0px"
+        });
+
+
+    galleryElements.forEach((element, index) => {
+
+        element.style.transitionDelay =
+            `${Math.min(index * 0.08, 0.32)}s`;
+
+        galleryObserver.observe(element);
+
+    });
+
+});

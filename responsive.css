@@ -1890,3 +1890,174 @@ body.page-leaving{
         grid-template-columns:repeat(2, minmax(0, 1fr));
     }
 }
+/* ==================================================
+   PROJECT GALLERY RESPONSIVE
+================================================== */
+
+@media screen and (max-width:900px){
+
+    .project-gallery-section{
+        padding:
+            95px 24px
+            105px;
+    }
+
+    .gallery-section-heading{
+        margin-bottom:55px;
+    }
+
+    .gallery-section-heading h2{
+        font-size:40px;
+    }
+
+
+    /* Tablet */
+
+    .editorial-gallery{
+        grid-template-columns:
+            repeat(2, minmax(0,1fr));
+
+        grid-template-rows:
+            450px
+            300px;
+
+        gap:24px;
+    }
+
+    .editorial-main{
+        grid-column:1 / -1;
+        grid-row:auto;
+    }
+
+    .editorial-overlay{
+        left:24px;
+        right:24px;
+        bottom:22px;
+    }
+
+
+    .functional-projects{
+        margin-top:80px;
+        padding-top:65px;
+    }
+
+    .functional-projects-heading h2{
+        font-size:37px;
+    }
+
+    .functional-projects-grid{
+        gap:24px;
+    }
+
+    .functional-project-card{
+        height:350px;
+    }
+}
+
+
+@media screen and (max-width:600px){
+
+    .project-gallery-section{
+        padding:
+            75px 16px
+            85px;
+    }
+
+    .gallery-section-heading{
+        margin-bottom:40px;
+    }
+
+    .gallery-section-heading h2{
+        font-size:32px;
+    }
+
+    .gallery-section-heading p{
+        font-size:15px;
+    }
+
+
+    /* TELEFONDA TEK SÜTUN */
+
+    .editorial-gallery{
+        display:flex;
+
+        flex-direction:column;
+
+        gap:22px;
+    }
+
+    .editorial-card,
+    .editorial-main,
+    .editorial-secondary{
+        width:100%;
+        height:310px;
+    }
+
+    .editorial-overlay{
+        left:19px;
+        right:19px;
+        bottom:18px;
+    }
+
+    .editorial-overlay h3{
+        font-size:22px;
+    }
+
+    .gallery-number{
+        display:none;
+    }
+
+
+    /* Fonksiyonel */
+
+    .functional-projects{
+        margin-top:65px;
+        padding-top:50px;
+    }
+
+    .functional-projects-heading{
+        margin-bottom:30px;
+    }
+
+    .functional-projects-heading h2{
+        font-size:30px;
+    }
+
+    .functional-projects-heading p{
+        font-size:15px;
+    }
+
+    .functional-projects-grid{
+        grid-template-columns:1fr;
+
+        gap:22px;
+    }
+
+    .functional-project-card{
+        height:300px;
+    }
+
+
+    /* Mobilde yana kayan animasyon yok */
+
+    .editorial-main,
+    .editorial-secondary{
+        transform:translateY(30px);
+    }
+}
+
+
+/* Hareket azaltma */
+
+@media (prefers-reduced-motion:reduce){
+
+    .editorial-card,
+    .functional-project-card,
+    .functional-projects-heading{
+        opacity:1;
+
+        transform:none;
+
+        transition:none;
+    }
+}

@@ -155,3 +155,58 @@
 .cinematic-title.is-visible::after{
     transform:scaleX(1);
 }
+/* ==================================================
+   PROJECT GALLERY REVEAL
+================================================== */
+
+.editorial-card,
+.functional-project-card,
+.functional-projects-heading{
+    opacity:0;
+
+    transition:
+        opacity .85s ease,
+        transform .9s cubic-bezier(.2,.75,.25,1);
+}
+
+
+/* Ana foto soldan */
+
+.editorial-main{
+    transform:
+        translateX(-45px)
+        translateY(20px);
+}
+
+
+/* Sağdaki kartlar */
+
+.editorial-secondary{
+    transform:
+        translateX(45px)
+        translateY(20px);
+}
+
+
+/* Fonksiyonel başlık */
+
+.functional-projects-heading{
+    transform:translateY(35px);
+}
+
+
+/* Fonksiyonel fotoğraflar */
+
+.functional-project-card{
+    transform:translateY(45px);
+}
+
+
+/* Görününce */
+
+.editorial-card.gallery-visible,
+.functional-project-card.gallery-visible,
+.functional-projects-heading.gallery-visible{
+    opacity:1;
+    transform:none;
+}
