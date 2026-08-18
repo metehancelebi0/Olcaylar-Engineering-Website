@@ -4969,3 +4969,29 @@ svg{
 
     border-color:#e2b92f;
 }
+/* ==================================================
+   HERO OPTICAL CENTER FIX
+   PC + TABLET + MOBILE
+================================================== */
+
+.hero-content,
+.page-hero-content,
+.projects-video-content{
+    position:relative;
+    left:12px;
+    margin-left:auto;
+    margin-right:auto;
+    text-align:center;
+}
+
+
+/* Telefonda daha küçük düzeltme */
+@media screen and (max-width:768px){
+
+    .hero-content,
+    .page-hero-content,
+    .projects-video-content{
+        left:6px;
+    }
+
+}
