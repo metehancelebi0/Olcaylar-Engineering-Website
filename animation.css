@@ -210,3 +210,17 @@
     opacity:1;
     transform:none;
 }
+@media screen and (max-width: 768px) {
+
+    .fade-up.show,
+    .fade-left.show,
+    .fade-right.show,
+    .zoom-in.show,
+    .reveal.show,
+    .show,
+    .visible {
+
+        filter: none !important;
+        -webkit-filter: none !important;
+    }
+}
