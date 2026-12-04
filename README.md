@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://olcaylarmuhendislik.com">
-    <img src="./olcaylar-logo.png" alt="Olcaylar İnşaat · Mühendislik" width="640">
+    <img src="./docs/olcaylar-logo-white.svg" alt="Olcaylar Construction and Engineering" width="640">
   </a>
 </p>
 
@@ -13,7 +13,7 @@
 
 ## About
 
-A corporate website developed for Olcaylar İnşaat · Mühendislik to showcase the company's services, projects, references and contact information.
+A corporate website developed for Olcaylar Construction and Engineering to showcase the company's services, projects, references and contact information.
 
 ## Features
 
